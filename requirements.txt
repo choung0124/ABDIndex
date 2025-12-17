@@ -1,0 +1,7 @@
+streamlit
+streamlit-chromadb-connection
+python-docx
+chromadb
+fitz
+pdfplumber
+sentence-transformers
